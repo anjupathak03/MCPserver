@@ -39,7 +39,7 @@ Think of it like this:
 ### Step 1: Build the Server
 
 ```bash
-cd c:\Users\nehap\keploy\mcp-learning-server
+cd c:\Users\nehap\mcp-learning-server
 go mod tidy
 go build -o mcp-server.exe .
 ```
